@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bulk File Rename Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Bulk File Rename Tool</h1>
+<p>Upload multiple files and rename them instantly</p>
+
+<input type="file" id="fileInput" multiple>
+
+<input type="text" id="pattern" placeholder="Enter name pattern (example: Vacation)">
+
+<button id="previewBtn">Preview Rename</button>
+<button id="downloadBtn">Download ZIP</button>
+
+<div id="preview"></div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
